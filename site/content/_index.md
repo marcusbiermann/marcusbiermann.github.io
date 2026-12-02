@@ -208,7 +208,7 @@ teaching:
           title: Macroeconomics I, MSc-level lecture
         - date: 2024-
           title: Außenwirtschaft, BSc-level lecture
-        - date: 2023-
+        - date: 2023-2026
           title: Außenwirtschaft & Macroeconomics II, MSc-level lecture
     - headline: London School of Economics
       rows:
