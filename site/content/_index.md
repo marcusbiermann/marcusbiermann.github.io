@@ -18,6 +18,20 @@ home:
   job_paper_2: https://drive.google.com/open?id=1PMjWCTguR3_jCHk7fG0fO6IycnLCv9fc
   locations: []
 papers:
+  - title: "The Leaky Pipeline in Economics Seminars: Gendered Opportunities Before
+      and During COVID-19 (with Anna Zaharieva)"
+    headline: Working Papers
+    subtitle: December 2026
+    description: We study how presentations in economics seminars are distributed
+      across academic ranks. Before the COVID-19 pandemic, 33.2% of seminars
+      were given by junior researchers (assistant professors). Following the
+      COVID-19 shock, the share of male junior speakers declined the most,
+      followed by a modest decline in the share of male senior researchers. The
+      share of female senior speakers increased the most, whereas the increase
+      for female junior faculty was more modest. To explain these patterns, we
+      develop a matching model featuring a substitution effect that influences
+      the share of male speakers and a network effect that influences the share
+      of junior speakers.
   - title: Where is Research in Top Economics Journals Presented? Evidence from
       Acknowledgments
     subtitle: August 2026
@@ -39,7 +53,7 @@ papers:
       Finally, home-institution presentations are not associated with lower
       average citation impact, although Harvard-presented QJE articles are more
       frequently observed in both tails of the citation distribution.
-    headline: Working Papers
+    headline: ""
 publications:
   - title: "The Ripple Effect: Trade Linkages and the Stock Market Response to the
       Russia-Ukraine War"
@@ -187,8 +201,6 @@ publications:
 wip:
   - title: "Cross-border Acquisitions and Network Effects in Services Trade:
       Evidence from Germany (with My Nguyen)"
-  - title: "The Leaky Pipeline in Economics Seminars: Gendered Opportunities Before
-      and During COVID-19 (with Anna Zaharieva)"
   - title: Do Public Perceptions Matter for International Trade? The Case of GMOs
       (with Gonzague Vannoorenberghe)
   - title: Financing Service Trade (with Peter Eppinger and Karol Paludkiewicz)
