@@ -32,7 +32,7 @@ papers:
       develop a matching model featuring a substitution effect that influences
       the share of male speakers and a network effect that influences the share
       of junior speakers.
-    link: https://drive.google.com/file/d/1li0iqPqhxvvWR9pHBLrZJLKpFVk-u5lK/view?usp=drive_link
+    link: https://drive.google.com/file/d/1li0iqPqhxvvWR9pHBLrZJLKpFVk-u5lK/view?usp=sharing
   - title: Where is Research in Top Economics Journals Presented? Evidence from
       Acknowledgments
     subtitle: August 2026
